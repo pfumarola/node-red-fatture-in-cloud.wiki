@@ -12,7 +12,7 @@ Mi terrai motivato a continuare a migliorare questo progetto :sunglasses:</p>
 <td>
 
 ### Troppo complicato? :dizzy_face:
-<p>Posso farlo io per te! <br>
+<p>Posso darti una mano! <br>
 Scrivimi per una consulenza :briefcase:</p>
 
 <div>
